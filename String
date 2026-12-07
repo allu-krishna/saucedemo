@@ -1,0 +1,5 @@
+let string : string = "Krishna";
+let city: string = "Hyderabad";
+
+console.log(string);
+console.log(city);
