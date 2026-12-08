@@ -65,10 +65,8 @@ test.only('TC04 - Sauce Labs Backpack', async ({ page }) => {
 
 });
 test.only('TC05 - alll links', async ({ page }) => {
-
-    const loginpage = new LoginPage(page);
-
-    await loginpage.loginverification();
+const loginpage = new LoginPage(page);
+await loginpage.loginverification();
 const text = await page.locator('//div[@class="inventory_item_name "]').allInnerTexts();
 console.log(text);
 

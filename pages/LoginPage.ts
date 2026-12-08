@@ -24,7 +24,6 @@ export class LoginPage {
  await this.password.fill(password)
  await this.page.waitForTimeout(3000)
  await this.loginBtn.click();
-
  }
 
  async loginverification(){
