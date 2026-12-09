@@ -1,6 +1,0 @@
-let numbers: number[] = [10, 20, 30];
-
-let names: string[] = ["Krishna", "Ram", "Raj"];
-
-console.log(numbers);
-console.log(names);

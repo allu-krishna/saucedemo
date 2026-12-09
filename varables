@@ -1,5 +1,0 @@
-let name: string = "Krishna";
-let age: number = 25;
-
-console.log("My name is " + name);
-console.log("My age is " + age);

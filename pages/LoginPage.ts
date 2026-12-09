@@ -22,7 +22,7 @@ export class LoginPage {
  async login(user:string,password:string){
  await this.username.fill(user);
  await this.password.fill(password)
- await this.page.waitForTimeout(3000)
+
  await this.loginBtn.click();
  }
 

@@ -1,4 +1,0 @@
-var name = "krishna";
-var name = "raju";
-
-console.log(name);

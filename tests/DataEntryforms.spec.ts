@@ -2,22 +2,20 @@
 import { test, expect } from '@playwright/test';
 
 test.beforeEach(async ({ page }) => {
- await page.waitForTimeout(3000);
-    await page.goto('https://testautomationpractice.blogspot.com/');
+    await page.goto('https://testautomationpractice.blogspot.com/', {
+        waitUntil: 'commit',
+    });
 
     // Enter Name
     await page.locator('#name').fill('Test Automation');
- await page.waitForTimeout(3000);
 
     // Enter Email
     await page.locator("input[placeholder='Enter EMail']")
         .fill('abcd@gmail.com');
- await page.waitForTimeout(3000);
 
     // Enter Phone
     await page.locator("input[placeholder='Enter Phone']")
         .fill('8904392121');
- await page.waitForTimeout(3000);
 
     // Enter Address
     await page.locator("//label[text()='Address:']/following-sibling::textarea")
@@ -48,8 +46,6 @@ test('Select options under dropdown country and color', async ({ page }) => {
 
 // Test 2: Dynamic START and STOP button
 test('dynamic start and stop button', async ({ page }) => {
- await page.waitForTimeout(3000);
-
     const startButton = page.getByRole('button', { name: 'START' });
     const stopButton = page.getByRole('button', { name: 'STOP' });
     console.log(startButton);
