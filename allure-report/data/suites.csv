@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","3062","demo","","2026-12-10","passed","2026-12-10","","DataEntryforms.spec.ts","",""
+"","2207","verify dyamic catalog spinner","","2026-12-10","passed","2026-12-10","","loginpage.spec.ts","",""
